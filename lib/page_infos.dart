@@ -8,10 +8,20 @@ class PageInfos extends StatelessWidget {
     return MaterialApp(
       home: Scaffold(
         appBar: AppBar(title: const Text("Page d’infos")),
-        body: const Center(
+        body: Center(
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
-            children: [Text("Bienvenue sur la page Infos !")],
+            children: [
+              const Text("Bienvenue sur la page Infos !"),
+              const SizedBox(height: 20),
+
+              ElevatedButton(
+                onPressed: () {
+                  Navigator.pop(context);
+                },
+                child: const Text("Page précédente"),
+              ),
+            ],
           ),
         ),
       ),
