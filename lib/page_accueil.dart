@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_app_navigation/page_infos.dart';
+import 'package:flutter_app_navigation/page_profil.dart';
 
 class PageAccueil extends StatelessWidget {
   const PageAccueil({super.key});
@@ -16,6 +17,7 @@ class PageAccueil extends StatelessWidget {
               const Text("Bienvenue sur la page d'accueil !"),
               const SizedBox(height: 20),
 
+              // Bouton vers PageInfos
               ElevatedButton(
                 onPressed: () {
                   Navigator.push(
@@ -24,6 +26,19 @@ class PageAccueil extends StatelessWidget {
                   );
                 },
                 child: const Text("Aller à la page Infos"),
+              ),
+
+              const SizedBox(height: 10),
+
+              // Bouton vers PageProfil
+              ElevatedButton(
+                onPressed: () {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(builder: (context) => const PageProfil()),
+                  );
+                },
+                child: const Text("Aller à la page Profil"),
               ),
             ],
           ),
